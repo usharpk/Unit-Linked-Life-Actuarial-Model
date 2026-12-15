@@ -1,0 +1,12 @@
+Assumption,Value
+allocation_rate,0.9
+bid_offer_spread,0.05
+mort_charge_rate,0.01
+inv_return_rate,0.105
+fund_mgt_charge_rate,0.005
+non_unit_inv_return_rate,0.06
+discount_rate,0.08
+initial_expense,100
+renewal_expense,12
+initial_commission_rate,0.1
+renewal_commission_rate,0.01
